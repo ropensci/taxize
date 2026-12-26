@@ -4,7 +4,14 @@
 \alias{worms_downstream}
 \title{Retrieve all taxa names downstream in hierarchy for WORMS}
 \usage{
-worms_downstream(id, downto, intermediate = FALSE, start = 1, ...)
+worms_downstream(
+  id,
+  downto,
+  intermediate = FALSE,
+  start = 1,
+  ...,
+  accepted = FALSE
+)
 }
 \arguments{
 \item{id}{(integer) One or more AphiaID's}
@@ -17,11 +24,14 @@ to spell it correctly. See \link{rank_ref_zoo} for spelling.}
 with target taxon rank names, with additional list of data.frame's of
 intermediate taxonomic groups. Default: \code{FALSE}}
 
-\item{start}{(integer) Record number to start at}
+\item{start}{(integer) First record to retrieve, counting from 1.}
 
 \item{...}{crul options passed on to \code{\link[worrms:wm_children]{worrms::wm_children()}}, including the
 parameters \code{marine_only} and \code{offset}, see \code{?worrms::wm_children} for
 details}
+
+\item{accepted}{(logical) If \code{TRUE}, keep only names with status
+\code{"accepted"} at each rank. By default synonyms are included.}
 }
 \value{
 data.frame of taxonomic information downstream to family from e.g.,
@@ -35,6 +45,7 @@ Retrieve all taxa names downstream in hierarchy for WORMS
 \dontrun{
 ## the genus Gadus
 worms_downstream(id = 125732, downto="species")
+worms_downstream(id = 123206, downto="genus", accepted = TRUE)
 worms_downstream(id = 125732, downto="species", intermediate=TRUE)
 
 worms_downstream(id = 51, downto="class")

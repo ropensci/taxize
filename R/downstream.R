@@ -37,7 +37,8 @@
 #' @param x Deprecated, see `sci_id`
 #' @param ... Further args passed on to [itis_downstream()],
 #' [gbif_downstream()], [ncbi_downstream()],
-#' [worms_downstream()], or [bold_downstream()]
+#' [worms_downstream()], or [bold_downstream()]. For WoRMS, use
+#' `accepted = TRUE` to exclude synonyms at each rank.
 #'
 #' @return A named list of data.frames with the downstream names of every
 #' supplied taxa. You get an NA if there was no match in the database.
