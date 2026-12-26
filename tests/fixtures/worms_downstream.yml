@@ -286,7 +286,7 @@ http_interactions:
   recorded_with: vcr/1.6.0.91, webmockr/1.0.0
 - request:
     method: get
-    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/125732?marine_only=true&offset=50
+    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/125732?marine_only=true&offset=51
     body:
       encoding: ''
       string: ''
@@ -316,12 +316,7 @@ http_interactions:
     body:
       encoding: ''
       file: no
-      string: '[{"AphiaID":300758,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=300758","scientificname":"Gadus
-        magellanicus","authority":"Forster, 1801","status":"unaccepted","unacceptreason":"synonym","taxonRankID":220,"rank":"Species","valid_AphiaID":234645,"valid_name":"Paranotothenia
-        magellanica","valid_authority":"(Forster, 1801)","parentNameUsageID":125732,"kingdom":"Animalia","phylum":"Chordata","class":"Teleostei","order":"Gadiformes","family":"Gadidae","genus":"Gadus","citation":"Froese,
-        R. and D. Pauly. Editors. (2025). FishBase. Gadus magellanicus Forster, 1801.
-        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=300758
-        on 2025-01-29","lsid":"urn:lsid:marinespecies.org:taxname:300758","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":null,"match_type":"exact","modified":"2017-08-17T13:35:34.540Z"},{"AphiaID":300759,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=300759","scientificname":"Gadus
+      string: '[{"AphiaID":300759,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=300759","scientificname":"Gadus
         maraldi","authority":"Risso, 1810","status":"unaccepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":126488,"valid_name":"Gadella
         maraldi","valid_authority":"(Risso, 1810)","parentNameUsageID":125732,"kingdom":"Animalia","phylum":"Chordata","class":"Teleostei","order":"Gadiformes","family":"Gadidae","genus":"Gadus","citation":"Froese,
         R. and D. Pauly. Editors. (2025). FishBase. Gadus maraldi Risso, 1810. Accessed
@@ -566,39 +561,5 @@ http_interactions:
         R. and D. Pauly. Editors. (2025). FishBase. Gadus wachna Pallas, 1814. Accessed
         through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=300794
         on 2025-01-29","lsid":"urn:lsid:marinespecies.org:taxname:300794","isMarine":1,"isBrackish":1,"isFreshwater":1,"isTerrestrial":0,"isExtinct":null,"match_type":"exact","modified":"2023-01-10T08:56:01.993Z"}]'
-  recorded_at: 2025-01-29 19:14:03 GMT
-  recorded_with: vcr/1.6.0.91, webmockr/1.0.0
-- request:
-    method: get
-    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/125732?marine_only=true&offset=100
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      User-Agent: libcurl/7.81.0 r-curl/6.1.0 crul/1.5.0
-      Accept-Encoding: gzip, deflate
-      Accept: application/json, text/xml, application/xml, */*
-  response:
-    status:
-      status_code: '204'
-      message: No Content
-      explanation: Request fulfilled, nothing follows
-    headers:
-      status: 'HTTP/2 204 '
-      date: Wed, 29 Jan 2025 19:14:03 GMT
-      server: Apache/2.4.62 (Win64)
-      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
-        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
-        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
-      cross-origin-opener-policy: same-origin
-      access-control-allow-origin: '*'
-      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
-        Authorization
-      access-control-allow-methods: GET, POST, OPTIONS
-      set-cookie: vliz_webc=vliz_webc2; path=/
-    body:
-      encoding: ''
-      file: no
-      string: ''
   recorded_at: 2025-01-29 19:14:03 GMT
   recorded_with: vcr/1.6.0.91, webmockr/1.0.0

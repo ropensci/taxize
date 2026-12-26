@@ -46,7 +46,8 @@ downstream(...)
 \arguments{
 \item{...}{Further args passed on to \code{\link[=itis_downstream]{itis_downstream()}},
 \code{\link[=gbif_downstream]{gbif_downstream()}}, \code{\link[=ncbi_downstream]{ncbi_downstream()}},
-\code{\link[=worms_downstream]{worms_downstream()}}, or \code{\link[=bold_downstream]{bold_downstream()}}}
+\code{\link[=worms_downstream]{worms_downstream()}}, or \code{\link[=bold_downstream]{bold_downstream()}}. For WoRMS, use
+\code{accepted = TRUE} to exclude synonyms at each rank.}
 
 \item{sci_id}{Vector of taxa names (character) or IDs (character or numeric)
 to query.}
