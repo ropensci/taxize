@@ -1,10 +1,9 @@
 context("worms_downstream")
 
 test_that("worms_downstream works", {
-  skip_on_cran()
   vcr::use_cassette("worms_downstream", {
     aa <- suppressWarnings(worms_downstream(id = 125732, downto = "species"))
-  })
+  }, record = "none")
 
   expect_is(aa, "data.frame")
   expect_type(aa$id, "integer")
@@ -17,11 +16,10 @@ test_that("worms_downstream works", {
 })
 
 test_that("worms_downstream intermediate param works", {
-  skip_on_cran()
   vcr::use_cassette("worms_downstream_intermediate_param", {
     cc <- suppressWarnings(worms_downstream(id = 125732, downto = "species", 
       intermediate = TRUE, accepted = TRUE))
-  })
+  }, record = "none")
 
   expect_is(cc, "list")
   expect_is(cc$target, "data.frame")
@@ -48,11 +46,10 @@ test_that("worms_downstream fails well", {
 })
 
 test_that("worms_downstream - start param", {
-  skip_on_cran()
   vcr::use_cassette("worms_downstream_start_param", {
     aa <- suppressWarnings(worms_downstream(125732, "species", start = 1))
     bb <- suppressWarnings(worms_downstream(125732, "species", start = 3))
-  })
+  }, record = "none")
 
   expect_is(aa, "data.frame")
   expect_is(bb, "data.frame")
